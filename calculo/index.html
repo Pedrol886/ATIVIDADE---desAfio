@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simuladores de Física</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Simuladores de Física</h1>
+
+  <section>
+    <h2>1. Velocidade Média</h2>
+    <form id="formVelocidade">
+      <label>Δs (km): <input type="number" id="distancia" required></label>
+      <label>Δt (h): <input type="number" id="tempo" required></label>
+      <button type="button" onclick="calcularVelocidade()">Calcular</button>
+    </form>
+    <p id="resultadoVelocidade"></p>
+  </section>
+
+  <section>
+    <h2>2. Força Resultante</h2>
+    <form id="formForca">
+      <label>m (kg): <input type="number" id="massa" required></label>
+      <label>a (m/s²): <input type="number" id="aceleracao" required></label>
+      <button type="button" onclick="calcularForca()">Calcular</button>
+    </form>
+    <p id="resultadoForca"></p>
+  </section>
+
+  <section>
+    <h2>3. Energia Cinética</h2>
+    <form id="formEnergia">
+      <label>m (kg): <input type="number" id="massaEc" required></label>
+      <label>v (m/s): <input type="number" id="velocidadeEc" required></label>
+      <button type="button" onclick="calcularEnergia()">Calcular</button>
+    </form>
+    <p id="resultadoEnergia"></p>
+  </section>
+
+  <section>
+    <h2>4. Potência Mecânica</h2>
+    <form id="formPotencia">
+      <label>E (J): <input type="number" id="energia" required></label>
+      <label>t (s): <input type="number" id="tempoPot" required></label>
+      <button type="button" onclick="calcularPotencia()">Calcular</button>
+    </form>
+    <p id="resultadoPotencia"></p>
+  </section>
+
+  <section>
+    <h2>5. Pressão</h2>
+    <form id="formPressao">
+      <label>F (N): <input type="number" id="forcaP" required></label>
+      <label>A (m²): <input type="number" id="area" required></label>
+      <button type="button" onclick="calcularPressao()">Calcular</button>
+    </form>
+    <p id="resultadoPressao"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
